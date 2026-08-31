@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Froilan S. Javier | Virtual Assistant</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#eef2f7;color:#172033}
+.page{min-height:100vh;padding:72px 7vw;display:flex;align-items:center;position:relative;overflow:hidden;scroll-snap-align:start}
+main{scroll-snap-type:y mandatory}
+h1,h2,h3{margin:0;color:#092454}
+h1{font-size:clamp(48px,8vw,108px);line-height:.9;letter-spacing:-4px}
+h2{font-size:clamp(40px,6vw,72px);line-height:.95;letter-spacing:-2px;margin:14px 0 25px}
+p,li{font-size:18px;line-height:1.65;color:#536071}
+.wrap{width:min(1180px,100%);margin:auto}
+.eyebrow{font-size:14px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:#1d63ad}
+.eyebrow:before{content:"";display:inline-block;width:32px;height:2px;background:#1d63ad;vertical-align:middle;margin-right:10px}
+.hero{background:linear-gradient(135deg,#fff,#edf4fb)}
+.hero-grid{display:grid;grid-template-columns:1fr .8fr;gap:60px;align-items:center}
+.subtitle{font-size:25px;font-weight:800;color:#1d63ad;margin:25px 0 16px}
+.btn{display:inline-block;padding:15px 22px;border-radius:12px;text-decoration:none;font-weight:800;margin:8px 8px 0 0}
+.primary{background:#092454;color:#fff}.secondary{background:#fff;color:#092454;border:1px solid #d5dce7}
+.photo{width:100%;max-width:500px;display:block;margin:auto;border-radius:32px;box-shadow:0 30px 80px #09245433}
+.hero .photo{transform:rotate(2deg)}
+.card{background:#fff;border:1px solid #dfe5ee;border-radius:24px;padding:30px;box-shadow:0 18px 50px #09245412}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.five{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.number{font-size:45px;font-weight:900;color:#fff}
+.stat{background:#092454;color:#fff;border-radius:20px;padding:24px}.stat p{color:#dce7f8;font-size:14px}
+.icon{width:52px;height:52px;border-radius:15px;background:#eaf2fb;display:grid;place-items:center;font-size:25px;margin-bottom:18px}
+.skill{min-height:190px}
+.green{background:linear-gradient(145deg,#f8fbf7,#eaf3e9)}
+.final{background:#092454;text-align:center}
+.final h2,.final .eyebrow{color:#fff}.final .eyebrow:before{background:#fff}
+.final p{color:#d7e1ef}
+.contact{background:#ffffff12;border:1px solid #ffffff22;border-radius:18px;padding:20px}
+.contact b{color:#fff}.contact p{font-size:15px;margin:6px 0}
+nav{position:fixed;z-index:20;top:15px;left:50%;transform:translateX(-50%);background:#ffffffdd;border:1px solid #dfe5ee;border-radius:16px;padding:8px;backdrop-filter:blur(15px);box-shadow:0 10px 35px #09245414}
+nav a{display:inline-block;color:#30415a;text-decoration:none;font-size:13px;font-weight:800;padding:9px 11px;border-radius:9px}
+nav a:hover{background:#092454;color:white}
+.reveal{animation:up .9s ease both}
+.delay{animation-delay:.15s}.delay2{animation-delay:.3s}.delay3{animation-delay:.45s}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.float{position:absolute;bottom:35px;left:-15px;background:#fff;padding:15px 18px;border-radius:16px;box-shadow:0 18px 45px #09245422;font-size:14px}
+.float strong{display:block;font-size:25px;color:#092454}
+@media(max-width:850px){
+ nav{display:none}
+ .page{padding:90px 20px 65px}
+ .hero-grid,.two{grid-template-columns:1fr}
+ .three{grid-template-columns:1fr 1fr}
+ .five{grid-template-columns:1fr 1fr}
+ .photo{max-width:430px}
+}
+@media(max-width:520px){.three,.five{grid-template-columns:1fr}h1{letter-spacing:-2px}}
+</style>
+</head>
+<body>
+<nav>
+<a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#expertise">EXPERTISE</a><a href="#approach">APPROACH</a><a href="#why">WHY ME</a><a href="#contact">CONTACT</a>
+</nav>
+
+<main>
+<section class="page hero" id="home">
+<div class="wrap hero-grid">
+<div class="reveal">
+<div class="eyebrow">Introducing</div>
+<h1>Froilan S.<br>Javier</h1>
+<div class="subtitle">Your Reliable Virtual Assistant</div>
+<p>Helping business owners manage daily tasks so they can focus on growth, stay more organized, and work efficiently.</p>
+<a class="btn primary" href="#about">Explore Portfolio ↓</a>
+<a class="btn secondary" href="mailto:fjavier040297@gmail.com">Get in Touch</a>
+</div>
+<div class="reveal delay2" style="position:relative">
+<img class="photo" src="portrait.jpg" alt="Froilan S. Javier">
+<div class="float"><strong>6 Years</strong>Government Hospital Office Experience</div>
+</div>
+</div>
+</section>
+
+<section class="page" id="about">
+<div class="wrap">
+<div class="eyebrow reveal">About Me</div>
+<h2 class="reveal delay">Reliable work.<br>Meaningful support.</h2>
+<div class="two">
+<div class="card reveal delay2">
+<h3>Professional Summary</h3>
+<p>I am a dedicated and detail-oriented virtual assistant with a strong background in Government Hospital Office settings in the Philippines. I am committed to delivering accurate, reliable, and efficient support that helps business owners and professionals streamline their operations and achieve their goals.</p>
+<p>I take pride in my strong work ethic, integrity, and commitment to excellence in every task I handle.</p>
+</div>
+<div>
+<div class="three">
+<div class="stat"><div class="number">6</div><p>Years of experience</p></div>
+<div class="stat"><div class="number">2</div><p>Core support areas</p></div>
+<div class="stat"><div class="number">2</div><p>Languages spoken</p></div>
+</div>
+<div class="card" style="margin-top:18px"><h3>Languages</h3><p>English • Filipino</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="page" id="expertise">
+<div class="wrap">
+<div class="eyebrow">Expertise</div>
+<h2>Organized, accurate,<br>and detail-oriented.</h2>
+<div class="three">
+<div class="card skill"><div class="icon">▤</div><h3>Administrative Support</h3><ul><li>Daily task coordination</li><li>Office support</li><li>Organization</li></ul></div>
+<div class="card skill"><div class="icon">⌁</div><h3>Data Entry</h3><ul><li>Accurate encoding</li><li>Information organization</li><li>Data handling</li></ul></div>
+<div class="card skill"><div class="icon">▣</div><h3>Patient Records</h3><ul><li>Records management</li><li>Confidential handling</li></ul></div>
+<div class="card skill"><div class="icon">✉</div><h3>Correspondence</h3><ul><li>Professional communication</li><li>Document preparation</li></ul></div>
+<div class="card skill"><div class="icon">▧</div><h3>Document Management</h3><ul><li>File organization</li><li>Retrieval support</li></ul></div>
+<div class="card skill"><div class="icon">◌</div><h3>Customer Support</h3><ul><li>Clear communication</li><li>Professional assistance</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="page green" id="approach">
+<div class="wrap two">
+<div>
+<div class="eyebrow">My Approach</div>
+<h2>Ownership from<br>start to finish.</h2>
+<p>I take immense pride in my work ethic, taking full ownership of every task assigned to me and striving to deliver exceptional results well ahead of deadlines.</p>
+</div>
+<div class="card">
+<h3 style="color:#2e6d3b;font-size:27px">What you can expect</h3>
+<p>Motivated by responsibility, I am committed to bringing continuous value, high efficiency, and dedication to your business or organization.</p>
+<div class="two">
+<div class="card"><b>✓ Strong work ethic</b></div>
+<div class="card"><b>✓ Deadline-conscious</b></div>
+<div class="card"><b>✓ Attention to detail</b></div>
+<div class="card"><b>✓ Continuous improvement</b></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="page" id="why">
+<div class="wrap">
+<div class="eyebrow">Why Choose Me?</div>
+<h2>A dependable partner<br>behind the scenes.</h2>
+<div class="five">
+<div class="card"><div class="icon">⌘</div><b>Detail-oriented and organized</b><p style="font-size:14px">in completing tasks</p></div>
+<div class="card"><div class="icon">✓</div><b>Responsible and reliable</b><p style="font-size:14px">in handling work</p></div>
+<div class="card"><div class="icon">↗</div><b>Flexible and adaptable</b><p style="font-size:14px">to different environments</p></div>
+<div class="card"><div class="icon">☏</div><b>Strong communication</b><p style="font-size:14px">skills</p></div>
+<div class="card"><div class="icon">✦</div><b>Quick to understand</b><p style="font-size:14px">instructions and new tasks</p></div>
+</div>
+<div class="two" style="margin-top:20px">
+<div class="card"><h3>Professional Background</h3><p>Experienced Virtual Assistant with expertise in Government Hospital Office settings in the Philippines. Skilled in administrative tasks, patient records management, and front-office support with accuracy and efficiency.</p></div>
+<div class="card"><h3>Personal Interests</h3><p>Continuous learning and self-improvement • Passionate about helping others • Value-driven and family-oriented</p></div>
+</div>
+</div>
+</section>
+
+<section class="page final" id="contact">
+<div class="wrap">
+<div class="eyebrow">Let's Work Together</div>
+<h2>Ready to make<br>work easier?</h2>
+<p style="max-width:700px;margin:0 auto 30px">Administrative support, customer support, data entry, document management, and correspondence management — delivered with care and efficiency.</p>
+<div class="three">
+<div class="contact"><b>Email</b><p>fjavier040297@gmail.com</p></div>
+<div class="contact"><b>Location</b><p>Philippines</p></div>
+<div class="contact"><b>Service</b><p>Virtual Assistant Services</p></div>
+</div>
+<a class="btn" style="background:white;color:#092454;margin-top:30px" href="mailto:fjavier040297@gmail.com">Contact Froilan</a>
+</div>
+</section>
+</main>
+</body>
+</html>
